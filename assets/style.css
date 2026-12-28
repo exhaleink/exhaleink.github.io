@@ -162,6 +162,27 @@ a { color: inherit; }
 }
 .badge-green { background: #e3f0ea; color: var(--accent); }
 .badge-blue { background: #e6eff8; color: #1d446b; }
+.badge-lvl-1 { background: #dff2e8; color: #184e34; }
+.badge-lvl-2 { background: #e4eef7; color: #1c4466; }
+.badge-lvl-3 { background: #fdf0d8; color: #6b440e; }
+.badge-lvl-4 { background: #f8e5dc; color: #7a3118; }
+.badge-lvl-5 { background: #efe4f5; color: #4f236b; }
+.difficulty-note {
+  background: #f8f4ed;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 0.75rem 0.95rem;
+  margin-bottom: 1.15rem;
+  font-size: 0.9rem;
+  color: #2d3a34;
+}
+.difficulty-note strong { color: var(--accent); }
+.card-tools {
+  font-size: 0.78rem;
+  color: var(--muted);
+  margin: -0.55rem 0 0.75rem;
+  line-height: 1.35;
+}
 .card h2 {
   margin: 0 0 0.45rem;
   font-size: 1.04rem;
