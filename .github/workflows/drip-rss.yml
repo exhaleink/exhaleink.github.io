@@ -45,7 +45,7 @@ jobs:
 
           boards = {
               "kids": "Big Easy Kids & Toddler Coloring Books",
-              "moms": "Screen-Free Kids & Mom Self-Care Coloring",
+              "moms": "Screen-Free Calm & Boredom-Busting Coloring",
               "cozy": "Bold & Easy Cozy Coloring Books",
               "seniors": "Large Print Coloring Books for Seniors",
           }
@@ -68,6 +68,8 @@ jobs:
                   ET.SubElement(el, "guid", {"isPermaLink": "false"}).text = row["Media URL"]
                   ET.SubElement(el, "pubDate").text = format_datetime(dt, usegmt=True)
                   ET.SubElement(el, "description").text = row["Description"]
+                  for kw in [k.strip() for k in row.get("Keywords", "").split(",") if k.strip()]:
+                      ET.SubElement(el, "category").text = kw
                   ET.SubElement(el, "enclosure", {"url": row["Media URL"], "type": "image/jpeg", "length": "120000"})
                   ET.SubElement(el, "{http://search.yahoo.com/mrss/}content", {"url": row["Media URL"], "medium": "image", "type": "image/jpeg"})
               tree = ET.ElementTree(rss)
