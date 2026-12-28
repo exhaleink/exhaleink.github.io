@@ -45,7 +45,8 @@ jobs:
 
           boards = {
               "kids": "Big Easy Kids & Toddler Coloring Books",
-              "moms": "Screen-Free Calm & Boredom-Busting Coloring",
+              "parents": "Screen-Free Calm & Boredom-Busting Coloring",
+              "grandparents": "Grandparent & Grandkid Coloring — Large Print & Gifts",
               "cozy": "Bold & Easy Cozy Coloring Books",
               "seniors": "Large Print Coloring Books for Seniors",
           }
