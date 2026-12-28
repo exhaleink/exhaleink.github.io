@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>Exhale Ink — Large Print Coloring Books for Seniors</title>
+    <link>https://exhaleink.github.io</link>
+    <description>Bold &amp; easy coloring books and sample peeks for Large Print Coloring Books for Seniors.</description>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 28 Dec 2026 20:45:49 GMT</lastBuildDate>
+    <item>
+      <title>Peek Inside: Sunlit Greenhouse &amp; Spring Blooms (Sample Pages)</title>
+      <link>https://exhaleink.github.io/books/spring-greenhouse-blooms/</link>
+      <guid isPermaLink="false">exhale-ink-spring-greenhouse-blooms-peek</guid>
+      <pubDate>Mon, 28 Dec 2026 20:00:00 GMT</pubDate>
+      <description>See the clean, uncluttered bold lines inside Sunlit Greenhouse &amp; Spring Blooms! 40 Full-Size Arched Conservatory Floral, Potting Bench &amp; Garden Sprout Scenes for Relaxation. Preview the book and grab the printable PDF or paperback. Also available as an Amazon paperback! #LargePrintColoring #SeniorActivities #RelaxingColoring #BoldAndEasy #ExhaleInk</description>
+      <enclosure url="https://exhaleink.github.io/assets/pins/spring-greenhouse-blooms/pin_02_peek.jpg" type="image/jpeg" length="144660" />
+      <media:content url="https://exhaleink.github.io/assets/pins/spring-greenhouse-blooms/pin_02_peek.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Sunlit Greenhouse &amp; Spring Blooms — Bold &amp; Easy Coloring Book</title>
+      <link>https://exhaleink.github.io/books/spring-greenhouse-blooms/</link>
+      <guid isPermaLink="false">exhale-ink-spring-greenhouse-blooms-cover</guid>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <description>40 Full-Size Arched Conservatory Floral, Potting Bench &amp; Garden Sprout Scenes for Relaxation. Instant 40-page printable PDF ($4.99) with bold, clean lines! Also available as an Amazon paperback! #LargePrintColoring #SeniorActivities #RelaxingColoring #BoldAndEasy #ExhaleInk</description>
+      <enclosure url="https://exhaleink.github.io/assets/pins/spring-greenhouse-blooms/pin_01_cover.jpg" type="image/jpeg" length="271626" />
+      <media:content url="https://exhaleink.github.io/assets/pins/spring-greenhouse-blooms/pin_01_cover.jpg" medium="image" type="image/jpeg" />
+    </item>
+  </channel>
+</rss>
