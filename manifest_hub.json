@@ -1,16 +1,16 @@
 {
   "brand": "Exhale Ink",
   "base_url": "https://exhaleink.github.io",
-  "as_of_date": "2026-12-28",
+  "as_of_date": "2026-12-29",
   "drip_start_date": "2026-12-28",
   "pins_per_day": 3,
   "books_built": 30,
   "total_pins_scheduled": 179,
   "active_rss_counts": {
-    "all": 10,
-    "kids": 2,
-    "parents": 2,
-    "grandparents": 2,
+    "all": 13,
+    "kids": 3,
+    "parents": 3,
+    "grandparents": 3,
     "cozy": 2,
     "seniors": 2
   },
